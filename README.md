@@ -43,8 +43,11 @@ LeetCode profile: [dimpple24](https://leetcode.com/u/dimpple24/)
 
 - Brute Force
 - Hashing
+- Set
 - Two Pointers
 - Sorting
 - Sliding Window
 - Stack
+- Monotonic Stack
 - Prefix and Suffix
+- Binary Search
