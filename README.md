@@ -31,6 +31,13 @@ LeetCode profile: [dimpple24](https://leetcode.com/u/dimpple24/)
 | 22 | Valid Parentheses | [LC #20](https://leetcode.com/problems/valid-parentheses/) | Easy | O(n) | O(n) |
 | 23 | Maximum Average Subarray I | [LC #643](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | O(n) | O(1) |
 | 24 | Longest Substring Without Repeating Characters | [LC #3](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | O(n) | O(min(n, charset)) |
+| 25 | [Min Stack](day-25-min-stack/day-25-min-stack.py) | [LC #155](https://leetcode.com/problems/min-stack/) | Medium | O(1) per operation | O(n) |
+| 26 | [Daily Temperatures](day-26-daily-temperatures/day-26-daily-temperatures.py) | [LC #739](https://leetcode.com/problems/daily-temperatures/) | Medium | O(n) | O(n) |
+| 27 | [Longest Repeating Character Replacement](day-27-longest-repeating-character-replacement/day-27-longest-repeating-character-replacement.py) | [LC #424](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | O(n) | O(1)* |
+| 28 | Recap / Revision Day (Saturday) | — | — | — | — |
+| 29 | [Binary Search](day-29-binary-search/day-29-binary-search.py) | [LC #704](https://leetcode.com/problems/binary-search/) | Easy | O(log n) | O(1) |
+| 30 | [First Bad Version](day-30-first-bad-version/day-30-first-bad-version.py) | [LC #278](https://leetcode.com/problems/first-bad-version/) | Easy | O(log n) | O(1) |
+
 
 ## Approaches
 
